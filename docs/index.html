@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mauricio Arellano | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <input type="radio" name="perfil" id="tab-games" class="tab-input" checked />
+  <input type="radio" name="perfil" id="tab-software" class="tab-input" />
+
+  <div class="page">
+    <header>
+      <div class="container nav">
+        <a href="#" class="brand">Mauricio<span>.</span></a>
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+            <a href="#stack" data-i18n="nav_stack">Stack</a>
+            <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+          </nav>
+          <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="badge" data-i18n="hero_badge">Ingeniero en Desarrollo de Software Interactivo y Videojuegos</div>
+        <h1>Mauricio Arellano Tsimogianis</h1>
+        <p data-i18n="hero_desc">
+          Desarrollo sistemas y optimización en Unreal Engine 5, así como sitios web, e-commerce y aplicaciones móviles listos para uso real.
+        </p>
+
+        <div class="mode-switcher" role="tablist" aria-label="Selector de perfil">
+          <label for="tab-games" class="mode-btn btn-games" data-i18n="tab_games">🎮 Videojuegos &amp; UE5</label>
+          <label for="tab-software" class="mode-btn btn-software" data-i18n="tab_software">💻 Software, Web &amp; Apps</label>
+        </div>
+
+        <div class="quick-actions">
+          <a class="btn btn-primary" href="https://github.com/MATMaucio" target="_blank" rel="noopener">GitHub (MATMaucio)</a>
+          <a class="btn" href="https://www.linkedin.com/in/TU-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="#contacto" data-i18n="btn_contact">Contactar</a>
+        </div>
+      </section>
+
+      <!-- VISTA 1: VIDEOJUEGOS & UE5 -->
+      <section id="proyectos" class="view-panel panel-games">
+        <h2 class="section-title" data-i18n="games_title">Perfil de Videojuegos e Ingeniería</h2>
+        <p class="section-subtitle" data-i18n="games_sub">
+          Egresado (promedio 9.65) enfocado en mecánicas interactivas, Render Targets, UI técnica, porteo y optimización.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag" data-i18n="cs_tag">Proyecto de Tesis · Solo Dev · UE5</span>
+            <h3>Cleaning Sea</h3>
+            <p data-i18n="cs_desc">
+              Videojuego 3D relajante (cozy) centrado en la limpieza de entornos marinos, optimizado para PC y Steam Deck.
+            </p>
+            <ul>
+              <li data-i18n="cs_li1"><strong>Limpieza dinámica:</strong> Implementación en tiempo real mediante <em>Render Targets</em> e iluminación estática optimizada.</li>
+              <li data-i18n="cs_li2"><strong>Sistemas e interfaz:</strong> Lógica de datos e interfaz (UI) para el Bestiario.</li>
+              <li data-i18n="cs_li3"><strong>Web &amp; Datos:</strong> Landing page conectada a <em>Supabase</em> para recolección de feedback de jugadores.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/MATMaucio/Cleaning-Sea-UE" target="_blank" rel="noopener" data-i18n="btn_github">Ver en GitHub</a>
+              <a class="btn" href="https://youtube.com" target="_blank" rel="noopener" data-i18n="btn_demo">Video Demo (1 min)</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-tag" data-i18n="ep_tag">Internado Profesional · 3 meses</span>
+            <h3>Eternal Pulse Games</h3>
+            <p data-i18n="ep_desc">
+              Participación en la migración y porteo de un proyecto de realidad virtual (VR) hacia la plataforma Roblox.
+            </p>
+            <ul>
+              <li data-i18n="ep_li1"><strong>Porteo técnico:</strong> Adaptación de mecánicas, controles y lógica de juego de VR al entorno de Roblox Studio.</li>
+              <li data-i18n="ep_li2"><strong>Desarrollo en Lua:</strong> Programación de scripts para mantener la jugabilidad funcional en la nueva plataforma.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn" href="https://github.com/MATMaucio" target="_blank" rel="noopener" data-i18n="btn_more_repos">Otros repositorios</a>
+            </div>
+          </article>
+        </div>
+
+        <section id="stack" class="stack-section">
+          <h2 class="section-title" data-i18n="stack_games_title">Stack Técnico — Videojuegos</h2>
+          <p class="section-subtitle" data-i18n="stack_games_sub">Motores, lenguajes y herramientas que uso en desarrollo interactivo.</p>
+          <div class="chips">
+            <span class="chip">Unreal Engine 5</span>
+            <span class="chip">Unity</span>
+            <span class="chip">Roblox Studio</span>
+            <span class="chip">C++</span>
+            <span class="chip">C#</span>
+            <span class="chip">Blueprints</span>
+            <span class="chip">Lua</span>
+            <span class="chip">Render Targets</span>
+            <span class="chip" data-i18n="chip_sd">Optimización Steam Deck</span>
+            <span class="chip">Git / GitHub</span>
+            <span class="chip">Supabase</span>
+          </div>
+        </section>
+      </section>
+
+      <!-- VISTA 2: SOFTWARE, WEB & APPS -->
+      <section class="view-panel panel-software">
+        <h2 class="section-title" data-i18n="sw_title">Perfil de Software, Web y Apps</h2>
+        <p class="section-subtitle" data-i18n="sw_sub">
+          Desarrollo de sitios web responsivos, e-commerce conectados a la nube y aplicaciones Android orientadas a usuarios y negocios reales.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag" data-i18n="web_tag">Web &amp; Base de Datos</span>
+            <h3>E-commerce &amp; Landing Pages</h3>
+            <p data-i18n="web_desc">
+              Desarrollo de tiendas en línea y páginas promocionales optimizadas para celular, rápidas y conectadas a la nube.
+            </p>
+            <ul>
+              <li data-i18n="web_li1"><strong>E-commerce de maquillaje:</strong> Catálogo y estructura web responsiva integrada con Supabase.</li>
+              <li data-i18n="web_li2"><strong>Landing Page Cleaning Sea:</strong> Página promocional con captura de feedback y gestión de datos en tiempo real.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/MATMaucio" target="_blank" rel="noopener" data-i18n="btn_view_code">Ver código en GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Mobile · MAT Companies Inc</span>
+            <h3 data-i18n="mob_title">Aplicaciones Android</h3>
+            <p data-i18n="mob_desc">
+              Creación, publicación y mantenimiento de aplicaciones móviles en Google Play Console.
+            </p>
+            <ul>
+              <li data-i18n="mob_li1"><strong>Apps publicadas:</strong> <em>Shop Play</em> y <em>MAT Easy App</em>.</li>
+              <li data-i18n="mob_li2"><strong>Enfoque:</strong> Interfaces claras y funcionales para dispositivos Android.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn" href="#contacto" data-i18n="btn_quote_app">Cotizar una app</a>
+            </div>
+          </article>
+        </div>
+
+        <section class="stack-section">
+          <h2 class="section-title" data-i18n="srv_title">Servicios para negocios</h2>
+          <p class="section-subtitle" data-i18n="srv_sub">Soluciones concretas para vender más o digitalizar tu negocio.</p>
+          <div class="grid-3">
+            <div class="card">
+              <span class="card-tag" data-i18n="srv1_tag">Entrada rápida</span>
+              <h3 data-i18n="srv1_title">Sitio Web + WhatsApp</h3>
+              <p data-i18n="srv1_desc">Tu catálogo, servicios, ubicación y botón directo a WhatsApp para que tus clientes te contacten fácil.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag">E-commerce</span>
+              <h3 data-i18n="srv2_title">Tienda en Línea</h3>
+              <p data-i18n="srv2_desc">Vende tus productos por internet con base de datos en la nube y diseño adaptado a celular.</p>
+            </div>
+            <div class="card">
+              <span class="card-tag" data-i18n="srv3_tag">A medida</span>
+              <h3 data-i18n="srv3_title">App Móvil o Web</h3>
+              <p data-i18n="srv3_desc">Herramientas personalizadas, apps en Android o sistemas web para automatizar procesos de tu negocio.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stack-section">
+          <h2 class="section-title" data-i18n="stack_sw_title">Stack Técnico — Software &amp; Web</h2>
+          <p class="section-subtitle" data-i18n="stack_sw_sub">Tecnologías principales para aplicaciones web, backend y móvil.</p>
+          <div class="chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">C#</span>
+            <span class="chip">Java</span>
+            <span class="chip">Supabase</span>
+            <span class="chip">Git / GitHub</span>
+            <span class="chip">GitHub Pages</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Google Play Console</span>
+          </div>
+        </section>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto">
+        <div class="contact-box">
+          <h2 data-i18n="contact_title">¿Hablamos?</h2>
+          <p data-i18n="contact_desc">
+            Disponible para oportunidades junior en desarrollo de software o videojuegos, así como proyectos freelance de páginas web y apps.
+          </p>
+          <div class="quick-actions">
+            <a class="btn btn-primary" href="https://wa.me/52TU_NUMERO_AQUI?text=Hola%20Mauricio%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20platicar%20contigo." target="_blank" rel="noopener">
+              WhatsApp
+            </a>
+            <a class="btn" href="mailto:tu-correo@ejemplo.com" data-i18n="btn_email">Enviar correo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        © 2026 Mauricio Arellano Tsimogianis · Ciudad de México / Estado de México
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
